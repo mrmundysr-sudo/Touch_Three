@@ -1,0 +1,210 @@
+{
+ "_readme": "Touch Three theme manifest. Every image/sound the game uses is listed here. Replace a file (same name) or change a path; if anything is missing or fails to load the game falls back to built-in vector art / generated sounds, so it never breaks. See ART_GUIDE.md.",
+ "name": "Garden Party (default)",
+ "version": 1,
+ "colors": {
+  "bg": "#1a0f12",
+  "panel": "#2b1722",
+  "panel2": "#3a2030",
+  "accent": "#ffcf33",
+  "accent2": "#ff5ea8",
+  "text": "#fff6e8",
+  "muted": "#c9b3b8",
+  "good": "#3ddc84",
+  "bad": "#ff5a5f",
+  "table": "#4a2a18"
+ },
+ "images": {
+  "title_bg": {
+   "src": "img/title_bg.jpg",
+   "size": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
+   "position": "50% 50%",
+   "fallback": "linear-gradient(#5b2a86,#e0703a 60%,#3a1c10)",
+   "note": "Title + menus background. Keep the middle ~35% busy-free: characters/logo sit there."
+  },
+  "table_bg": {
+   "src": "img/table_bg.jpg",
+   "size": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
+   "position": "50% 50%",
+   "fallback": "linear-gradient(#3a2236,#5a3420 50%,#3b2113)",
+   "note": "Play-table backdrop. Should be fairly dark so cards pop."
+  },
+  "win_bg": {
+   "src": "img/win_bg.jpg",
+   "size": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
+   "position": "50% 0%",
+   "fallback": "linear-gradient(#ffcf33,#ff7a3a)",
+   "note": "Victory screen. Artwork may have 'WIN' baked in."
+  },
+  "loss_bg": {
+   "src": "img/loss_bg.jpg",
+   "size": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
+   "position": "50% 0%",
+   "fallback": "linear-gradient(#3d2a63,#14101f)",
+   "note": "Defeat screen. Artwork may have 'TRY AGAIN' baked in."
+  },
+  "logo": {
+   "src": "img/logo.png",
+   "size": [
+    1100,
+    588
+   ],
+   "note": "Title logo, transparent PNG. If missing, a text logo is drawn."
+  },
+  "card_back": {
+   "src": "img/card_back.png",
+   "size": [
+    360,
+    540
+   ],
+   "note": "Back of every card, 2:3 ratio, transparent rounded corners."
+  },
+  "bubble": {
+   "src": "img/bubble.png",
+   "size": [
+    420,
+    276
+   ],
+   "note": "Speech bubble used for opponent chatter."
+  },
+  "sparkle": {
+   "src": "img/sparkle.png",
+   "size": [
+    96,
+    96
+   ],
+   "note": "Particle used for trio / win bursts."
+  }
+ },
+ "avatars": [
+  {
+   "id": "max",
+   "name": "Max",
+   "src": "img/avatar_1.png",
+   "voice": "boy",
+   "color": "#2f6fe4",
+   "crop": {
+    "zoom": "215%",
+    "x": "50%",
+    "y": "3%"
+   }
+  },
+  {
+   "id": "zoe",
+   "name": "Zoe",
+   "src": "img/avatar_2.png",
+   "voice": "girl",
+   "color": "#b04bd6",
+   "crop": {
+    "zoom": "215%",
+    "x": "50%",
+    "y": "3%"
+   }
+  },
+  {
+   "id": "biscuit",
+   "name": "Biscuit",
+   "src": "img/avatar_3.png",
+   "voice": "dog",
+   "color": "#e0a13a",
+   "crop": {
+    "zoom": "165%",
+    "x": "50%",
+    "y": "12%"
+   }
+  },
+  {
+   "id": "leo",
+   "name": "Leo",
+   "src": "img/avatar_4.png",
+   "voice": "boy",
+   "color": "#d6403a",
+   "crop": {
+    "zoom": "215%",
+    "x": "50%",
+    "y": "3%"
+   }
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "src": "img/avatar_5.png",
+   "voice": "girl",
+   "color": "#1fa58f",
+   "crop": {
+    "zoom": "215%",
+    "x": "50%",
+    "y": "3%"
+   }
+  }
+ ],
+ "cards": {
+  "palette": {
+   "1": "#e53935",
+   "2": "#fb8c00",
+   "3": "#1e88e5",
+   "4": "#d81b60",
+   "5": "#8e44ad",
+   "6": "#43a047",
+   "7": "#f2b01e",
+   "8": "#00897b",
+   "9": "#3949ab",
+   "10": "#8d6e63",
+   "11": "#aeb92f",
+   "12": "#00b8d4"
+  },
+  "darkText": [
+   "11"
+  ],
+  "faces": {},
+  "faces_note": "Optional full-art faces, e.g. \"5\":\"img/card_5.png\" (2:3 ratio). When present the picture replaces the drawn card face; number badges are still overlaid unless you set \"faceHasNumber\": true.",
+  "faceHasNumber": false
+ },
+ "audio": {
+  "sfx": {
+   "click": "audio/click.wav",
+   "select": "audio/select.wav",
+   "flip": "audio/flip.wav",
+   "match": "audio/match.wav",
+   "mismatch": "audio/mismatch.wav",
+   "trio": "audio/trio.wav",
+   "seven": "audio/seven.wav",
+   "turn": "audio/turn.wav",
+   "swap": "audio/swap.wav",
+   "victory": "audio/victory.wav",
+   "defeat": "audio/defeat.wav"
+  },
+  "note": "audio/note_{n}.wav",
+  "music": "audio/music.mp3",
+  "voices": {
+   "boy": {
+    "yes": "audio/voice_boy_yes.wav",
+    "ohno": "audio/voice_boy_ohno.wav"
+   },
+   "girl": {
+    "yes": "audio/voice_girl_yes.wav",
+    "ohno": "audio/voice_girl_ohno.wav"
+   },
+   "dog": {
+    "yes": "audio/voice_dog_yes.wav",
+    "ohno": "audio/voice_dog_ohno.wav"
+   }
+  }
+ }
+}

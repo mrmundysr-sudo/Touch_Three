@@ -1,0 +1,23 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Rules engine + AI self-play (1,400+ full games)
+        run: npm test
+      - name: Theme / art manifest check
+        run: python3 tools/check_art.py
+      - name: Browser smoke test (full games, all modes)
+        run: |
+          npx playwright install --with-deps chromium
+          npx http-server www -p 8080 -c-1 -s &
+          sleep 3
+          node tests/e2e/play.cjs http://localhost:8080/

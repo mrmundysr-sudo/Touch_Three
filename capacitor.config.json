@@ -1,0 +1,12 @@
+{
+  "appId": "com.touchthree.game",
+  "appName": "Touch Three",
+  "webDir": "www",
+  "backgroundColor": "#1a0f12",
+  "ios": { "contentInset": "never", "backgroundColor": "#1a0f12", "limitsNavigationsToAppBoundDomains": false },
+  "android": { "backgroundColor": "#1a0f12", "allowMixedContent": false },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 0, "launchAutoHide": true, "backgroundColor": "#1a0f12", "showSpinner": false },
+    "StatusBar": { "overlaysWebView": true, "style": "DARK" }
+  }
+}
